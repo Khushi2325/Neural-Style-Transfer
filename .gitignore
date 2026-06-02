@@ -1,0 +1,24 @@
+# Ignore macOS system files
+.DS_Store
+**/.DS_Store
+
+# Ignore Python bytecode directories
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Ignore local Python environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Ignore local runtime output
+NST_Code/static/uploads/
+
+# Ignore editor and OS noise
+.vscode/
+.idea/
+
+# Ignore nested/local Git metadata backups
+NST_Code/.git*/
